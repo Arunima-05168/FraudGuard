@@ -11,7 +11,7 @@
 ![LightGBM](https://img.shields.io/badge/LightGBM-4.x-green)
 ![Status](https://img.shields.io/badge/Status-Complete-success)
 
-**Author:** Sourish Dey · **GitHub:** [@sourishdey2005](https://github.com/sourishdey2005) · **Repo:** [sourishdey2005/FraudGuard](https://github.com/sourishdey2005/FraudGuard)
+**Author:** Arunima  
 
 ---
 
@@ -1411,7 +1411,7 @@ If you use this project or its ideas, cite as:
 ```bibtex
 @misc{fraudguard2026,
   title  = {FraudGuard v4.0: A Leak-Free, Custom-Architecture Pipeline for Credit Card Fraud Detection},
-  author = {Sourish Dey},
+  author = {Arunima },
   year   = {2026},
   note   = {Complete end-to-end pipeline with custom FraudFormer and AEGAN architectures.
             Test PR-AUC 0.5330 on synthetic interaction-driven fraud data.
@@ -1462,6 +1462,4 @@ This project is provided for educational and research purposes. The synthetic da
 
 **Last updated:** October 2026
 
-**Made by Sourish Dey**
-- GitHub: [@sourishdey2005](https://github.com/sourishdey2005)
-- Repository: [sourishdey2005/FraudGuard](https://github.com/sourishdey2005/FraudGuard)
+**Made by Arunima Dutta**
