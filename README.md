@@ -4,7 +4,7 @@
 
 **Version 4.0 — Complete Edition (v1 → v4)**
 
-![FraudGuard Cover](assets/credit_card_cover.svg)
+![FraudGuard Cover]https://www.bing.com/ck/a?!&&p=498e9eb6422d7612af3b743129f288d3686c146efe68ae98ee700892d2dd72c5JmltdHM9MTc5ODU4ODgwMA&ptn=3&ver=2&hsh=4&fclid=3381fa19-da32-6074-3519-e226db1961bd&u=a1L2ltYWdlcy9zZWFyY2g_cT1jcmVkaXQrY2FyZCtpbWFnZSZpZD02MzM1QzA3MDg1QjI3QkU4OENDMkY0QjI3MDIzRjc3MkFFQ0NFNkJBJkZPUk09SVFGUkJB
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-2.x-orange)
